@@ -19,7 +19,7 @@
 
 Desenvolvedor backend em evolução, com foco em Java e construção de sistemas na prática. Gosto de transformar ideias em projetos reais, aplicando código limpo e lógica bem estruturada para resolver problemas do dia a dia.
 
-- 🎓 **Formação:** Engenharia de Software - Unville
+- 🎓 **Formação:** Engenharia de Software - Univille
 - 💡 **O que me move:** Aprendizado contínuo, arquitetura de software e compartilhamento de conhecimento.
 
 ---
